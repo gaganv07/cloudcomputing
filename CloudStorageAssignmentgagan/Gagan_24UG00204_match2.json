@@ -1,0 +1,23 @@
+{
+  "student_name": "Gagan Gowda B M",
+  "student_id": "24UG00204",
+  "match_id": "IND-ENG-002",
+  "date": "2026-08-12",
+  "venue": "M. Chinnaswamy Stadium, Bengaluru",
+  "teams": {
+    "team_1": "India",
+    "team_2": "England"
+  },
+  "result": {
+    "winner": "England",
+    "margin": "5 wickets"
+  },
+  "scores": {
+    "India": 248,
+    "England": 251
+  },
+  "top_scorer": {
+    "player": "Sample English Player",
+    "runs": 97
+  }
+}

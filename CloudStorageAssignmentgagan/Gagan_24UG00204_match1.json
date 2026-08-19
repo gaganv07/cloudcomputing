@@ -1,0 +1,23 @@
+{
+  "student_name": "Gagan Gowda B M",
+  "student_id": "24UG00204",
+  "match_id": "IND-AUS-001",
+  "date": "2026-08-10",
+  "venue": "M. Chinnaswamy Stadium, Bengaluru",
+  "teams": {
+    "team_1": "India",
+    "team_2": "Australia"
+  },
+  "result": {
+    "winner": "India",
+    "margin": "14 runs"
+  },
+  "scores": {
+    "India": 285,
+    "Australia": 271
+  },
+  "top_scorer": {
+    "player": "Sample Indian Player",
+    "runs": 112
+  }
+}
